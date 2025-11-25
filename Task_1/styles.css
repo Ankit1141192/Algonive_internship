@@ -1,0 +1,185 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #111827;
+    font-family: "Caveat", cursive;
+    color: #e5e7eb;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 40px;
+    min-height: 100vh;
+}
+
+/* ------------------ Container ------------------ */
+.container {
+    width: 450px;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    animation: fadeUp 0.8s ease;
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+    text-align: center;
+    color: #fdfdfd;
+    margin-bottom: 20px;
+    font-size: 42px;
+    text-shadow: 0 0 12px #9333ea;
+}
+
+/* ------------------ Inputs ------------------ */
+input, textarea, select, button {
+    width: 100%;
+    margin: 12px 0;
+    padding: 12px;
+    font-size: 20px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    color: #f3f4f6;
+    font-family: "Caveat", cursive;
+}
+
+input, textarea, select {
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.18);
+    transition: 0.3s;
+}
+
+/* Input hover + focus animation */
+input:hover, textarea:hover, select:hover {
+    background: rgba(255,255,255,0.17);
+}
+
+input:focus, textarea:focus, select:focus {
+    box-shadow: 0 0 12px #8b5cf6;
+    transform: scale(1.03);
+}
+
+/* ------------------ Add Task Button ------------------ */
+button {
+    background: linear-gradient(45deg, #8b5cf6, #ec4899);
+    color: white;
+    font-weight: bold;
+    font-size: 26px;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 14px;
+    letter-spacing: 1px;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 16px #8b5cf680;
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+/* ------------------ Task List ------------------ */
+#taskList {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.task {
+    background: rgba(255,255,255,0.07);
+    padding: 16px 18px;
+    border-radius: 14px;
+    margin-bottom: 14px;
+    box-shadow: 0 0 12px rgba(255,255,255,0.08);
+    border-left: 6px solid #8b5cf6;
+    transition: 0.3s;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.task:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 18px rgba(255,255,255,0.10);
+}
+
+/* Completed task UI */
+.completed-card {
+    background: rgba(34,197,94,0.15);
+    border-left-color: #22c55e;
+}
+
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* Task text */
+.task h3 {
+    font-size: 28px;
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.small {
+    font-size: 18px;
+    color: #e5e7ebaa;
+}
+
+/* Reminder style */
+.reminder {
+    color: #f87171;
+    font-weight: bold;
+}
+
+/* Buttons inside task card */
+.task button {
+    font-size: 16px;
+    padding: 8px 14px;
+    border-radius: 10px;
+    margin-top: 6px;
+}
+
+/* Green */
+.done-btn {
+    background: #16a34a;
+}
+
+/* Yellow */
+.pending-btn {
+    background: #eab308;
+}
+
+/* Red */
+.delete-btn {
+    background: #dc2626;
+}
+select {
+    background: rgba(255,255,255,0.1) !important;
+    color: white !important;
+}
+select option {
+    background: #1f2937 !important;
+    color: white !important;
+    padding: 10px;
+    font-size: 18px;
+}
+select option:checked {
+    background: #4c1d95 !important;
+    color: white !important;
+}
+
